@@ -212,10 +212,6 @@ If you are logged into Salesforce, simply click the toolbar button and you will 
 
 The first time you use the extension, you will be prompted to provide your Workbench base URL. For example, if the login page for your Workbench instance is at http://localhost/workbench/login.php, just enter http://localhost/workbench. If you need to access the Options menu in the future, right-click on the toolbar button. Note, these browser extensions are not compatible with the public demo site at workbench.developerforce.com due to terms of service agreement and login CSRF requirements.
 
-[![Firefox logo 64.png](https://s3.amazonaws.com/dfc-wiki/en/images/a/a5/Firefox_logo_64.png)](/page/File:Firefox_logo_64.png)
-
-[![Google chrome logo 64.png](https://s3.amazonaws.com/dfc-wiki/en/images/d/db/Google_chrome_logo_64.png)](/page/File:Google_chrome_logo_64.png)
-
 **[Download for Firefox](https://addons.mozilla.org/en-US/firefox/addon/235866/?src=external-developerforce)**
 
 **[Download for Google Chrome](http://forceworkbench.googlecode.com/files/workbenchtoolsforchrome-1.0.0.crx)**
