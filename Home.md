@@ -8,9 +8,9 @@ Workbench is a powerful, web-based suite of tools designed for administrators an
 
 * [1 Screenshots](#screenshots)
 * [2 Demo](#demo)
-* [3 What's New in Workbench 25.0.1](#what.27s_new_in_workbench_25.0.1)
-* [4 What's New in Workbench 22.0.1](#What.27s_New_in_Workbench_22.0.1)
-  * [4.1 Single Record Data Actions](#Single_Record_Data_Actions)
+* [3 What's New in Workbench 25.0.1](#whats-new-in-workbench-2501)
+* [4 What's New in Workbench 22.0.1](#whats-new-in-workbench-2201)
+  * [4.1 Single Record Data Actions](#single_record_data_actions)
   * [4.2 Record Detail Page & Id Action Hover Menu](#Record_Detail_Page_.26_Id_Action_Hover_Menu)
   * [4.3 Security: OAuth Login, CSRF, Org Id Restrictions & More](#Security:_OAuth_Login.2C_CSRF.2C_Org_Id_Restrictions_.26_More)
   * [4.4 ...and a lot more](#...and_a_lot_more)
