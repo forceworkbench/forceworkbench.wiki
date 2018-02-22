@@ -689,15 +689,3 @@ In `/private/etc/php.ini`:
   `sudo apachectl restart`
 
 You should be good to go. Check with `php -m | grep soap`.
-
-# Support
-
-Please note that the **Workbench is NOT a supported product of or supported by salesforce.com, inc.** For support from the Open Source community, please visit this project's pages below:
-
-* [Feedback & Discussion](http://groups.google.com/group/forceworkbench)
-* [Issues, Bugs, & Feature Requests](https://github.com/ryanbrainard/forceworkbench/issues)
-* [Source Code](https://github.com/ryanbrainard/forceworkbenchbrowse)
-
-# Feedback
-
-Have something you want to discuss about the Workbench? Have a great idea for a new feature? Looking for support from the community? Want to find out the latest news about the Workbench? Visit the [Feedback & Discussion](http://groups.google.com/group/forceworkbench) page today.
