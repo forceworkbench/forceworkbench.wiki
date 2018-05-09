@@ -1,4 +1,4 @@
-[![Workbench logo.png](https://s3.amazonaws.com/dfc-wiki/en/images/b/b5/Workbench_logo.png)](/page/File:Workbench_logo.png)
+![Logo](https://s3.amazonaws.com/dfc-wiki/en/images/b/b5/Workbench_logo.png)
 
 Workbench is a powerful, web-based suite of tools designed for administrators and developers to interact with Salesforce.com organizations via the Force.com APIs. Workbench includes robust support for the Force.com Partner, Bulk, Rest, Streaming, Metadata, and Apex APIs that allows users to describe, query, manipulate, and migrate both data and metadata in Salesforce.com organizations directly in their web browser with a simple and intuitive user interface. Workbench also provides many advanced features for testing and troubleshooting the Force.com APIs, such as customizable SOAP headers, debug logs for API traffic, backward compatibility testing with previous API versions, and single sign-on integration within the Salesforce application.
 
@@ -48,57 +48,38 @@ Workbench is a powerful, web-based suite of tools designed for administrators an
 
 # Screenshots
 
-[![](https://s3.amazonaws.com/dfc-wiki/en/images/7/79/Wb2_advlogin.png)](/page/File:Wb2_advlogin.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:Wb2_advlogin.png "Enlarge")
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Wb2_advlogin.png)
 
 Advanced Login
 
-[![](https://s3.amazonaws.com/dfc-wiki/en/images/1/15/Wb2_describe.png)](/page/File:Wb2_describe.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:Wb2_describe.png "Enlarge")
+![](https://s3.amazonaws.com/dfc-wiki/en/images/1/15/Wb2_describe.png)
 
 Describing an Object
 
-[![](https://s3.amazonaws.com/dfc-wiki/en/images/d/d4/Wb2_query_to_CSV.png)](/page/File:Wb2_query_to_CSV.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:Wb2_query_to_CSV.png "Enlarge")
+![](https://s3.amazonaws.com/dfc-wiki/en/images/d/d4/Wb2_query_to_CSV.png)
 
 Exporting to a File
 
-[![](https://s3.amazonaws.com/dfc-wiki/en/images/c/c7/Wb2_sso.png)](/page/File:Wb2_sso.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:Wb2_sso.png "Enlarge")
-
+![](https://s3.amazonaws.com/dfc-wiki/en/images/c/c7/Wb2_sso.png)
 Single Sign-On Integration with Salesforce
 
-[![](https://s3.amazonaws.com/dfc-wiki/en/images/4/41/Wb2_insert_smart_lookup.png)](/page/File:Wb2_insert_smart_lookup.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:Wb2_insert_smart_lookup.png "Enlarge")
+![](https://s3.amazonaws.com/dfc-wiki/en/images/4/41/Wb2_insert_smart_lookup.png)
 
 Inserting Records with Smart Lookup
 
-[![](https://s3.amazonaws.com/dfc-wiki/en/images/1/1f/Wb2_search.png)](/page/File:Wb2_search.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:Wb2_search.png "Enlarge")
+![](https://s3.amazonaws.com/dfc-wiki/en/images/1/1f/Wb2_search.png)
 
 Searching for Records
 
-[![](https://s3.amazonaws.com/dfc-wiki/en/images/b/b1/Wb2_query.png)](/page/File:Wb2_query.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:Wb2_query.png "Enlarge")
+![](https://s3.amazonaws.com/dfc-wiki/en/images/b/b1/Wb2_query.png)
 
 Running a Query in the Browser
 
-[![](https://s3.amazonaws.com/dfc-wiki/en/images/a/a2/Wb2_metdataStatus.png)](/page/File:Wb2_metdataStatus.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:Wb2_metdataStatus.png "Enlarge")
+![](https://s3.amazonaws.com/dfc-wiki/en/images/a/a2/Wb2_metdataStatus.png)
 
 Metadata Retrieve
 
-[![](https://s3.amazonaws.com/dfc-wiki/en/images/2/23/Wb2_settings.png)](/page/File:Wb2_settings.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:Wb2_settings.png "Enlarge")
+![](https://s3.amazonaws.com/dfc-wiki/en/images/2/23/Wb2_settings.png)
 
 Workbench and API Settings
 
@@ -112,33 +93,22 @@ Workbench 25.0.1 introduces background processing for long running operations, w
 
 # What's New in Workbench 22.0.1
 
-[![](https://s3.amazonaws.com/dfc-wiki/en/images/a/a1/Workbench-single-row-insert-select.png)](/page/File:Workbench-single-row-insert-select.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:Workbench-single-row-insert-select.png "Enlarge")
-
+![](https://s3.amazonaws.com/dfc-wiki/en/images/a/a1/Workbench-single-row-insert-select.png)
 Single Record Section
 
-[![](https://s3.amazonaws.com/dfc-wiki/en/images/c/c8/Workbench-single-row-insert.png)](/page/File:Workbench-single-row-insert.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:Workbench-single-row-insert.png "Enlarge")
+![](https://s3.amazonaws.com/dfc-wiki/en/images/c/c8/Workbench-single-row-insert.png)
 
 Single Record Insert Page
 
-[![](https://s3.amazonaws.com/dfc-wiki/en/images/1/1b/Workbench-single-row-detail.png)](/page/File:Workbench-single-row-detail.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:Workbench-single-row-detail.png "Enlarge")
+![](https://s3.amazonaws.com/dfc-wiki/en/images/1/1b/Workbench-single-row-detail.png)
 
 Record Detail Page
 
-[![](https://s3.amazonaws.com/dfc-wiki/en/images/c/c2/Workbench-id-action-hover.png)](/page/File:Workbench-id-action-hover.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:Workbench-id-action-hover.png "Enlarge")
+![](https://s3.amazonaws.com/dfc-wiki/en/images/c/c2/Workbench-id-action-hover.png)
 
 Id Actions Hover Menu
 
-[![](https://s3.amazonaws.com/dfc-wiki/en/images/b/b4/Workbench-oauth-login.png)](/page/File:Workbench-oauth-login.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:Workbench-oauth-login.png "Enlarge")
+![](https://s3.amazonaws.com/dfc-wiki/en/images/b/b4/Workbench-oauth-login.png)
 
 OAuth 2.0 Login without Need to Provide Credential to Workbench
 
@@ -168,7 +138,7 @@ In addition to updates for Salesforce Summer '11 and API 22.0, the new Workbench
 
 **NOTE**: This article has been updated for the Winter '12 release (API version 23.0). The [Streaming API documentation contains a code sample](http://www.salesforce.com/us/developer/docs/api_streaming/index_Left.htm#StartTopic=Content/code_sample_java_add_source.htm) that can be configured to work with both API version 23.0 and the previous release, 22.0.
 
-[![Streaming-client-torn.png](https://s3.amazonaws.com/dfc-wiki/en/images/e/e7/Streaming-client-torn.png)](/page/File:Streaming-client-torn.png)
+![](https://s3.amazonaws.com/dfc-wiki/en/images/e/e7/Streaming-client-torn.png)
 
 With this new utility, in one easy-to-use interface, you can:
 
@@ -187,7 +157,7 @@ To learn more about the Streaming API and about the developer preview, [see the 
 
 ## User Info Hover
 
-[![Screenshot-secondary-user-info.png](https://s3.amazonaws.com/dfc-wiki/en/images/4/45/Screenshot-secondary-user-info.png)](/page/File:Screenshot-secondary-user-info.png)
+![](https://s3.amazonaws.com/dfc-wiki/en/images/4/45/Screenshot-secondary-user-info.png)
 
 This is a such simple feature that has already received plenty of praise during the beta for its helpfulness. Instead of having to go to the Session Info page to find additional information about your user, now you can just hover over the user info on the top-right of every page to see:
 
@@ -200,7 +170,7 @@ This is very helpful for users who commonly log into multiple orgs or jump betwe
 
 ## Enhanced Query Result Pagination
 
-[![Incrementing query results.png](https://s3.amazonaws.com/dfc-wiki/en/images/0/02/Incrementing_query_results.png)](/page/File:Incrementing_query_results.png)
+![](https://s3.amazonaws.com/dfc-wiki/en/images/0/02/Incrementing_query_results.png)
 
 Another simple feature that goes a long way. Now, instead restarting on every page, the row numbers on SOQL query result continue from page to page.
 
@@ -216,9 +186,9 @@ The first time you use the extension, you will be prompted to provide your Workb
 
 **[Download for Google Chrome](http://forceworkbench.googlecode.com/files/workbenchtoolsforchrome-1.0.0.crx)**
 
-[![WorkbenchToolsForFirefoxScreenshot.png](https://s3.amazonaws.com/dfc-wiki/en/images/d/de/WorkbenchToolsForFirefoxScreenshot.png)](/page/File:WorkbenchToolsForFirefoxScreenshot.png)
+![](https://s3.amazonaws.com/dfc-wiki/en/images/d/de/WorkbenchToolsForFirefoxScreenshot.png)
 
-[![WorkbenchToolsForGoogleChromeScreenshot.png](https://s3.amazonaws.com/dfc-wiki/en/images/8/8e/WorkbenchToolsForGoogleChromeScreenshot.png)](/page/File:WorkbenchToolsForGoogleChromeScreenshot.png)
+![](https://s3.amazonaws.com/dfc-wiki/en/images/8/8e/WorkbenchToolsForGoogleChromeScreenshot.png)
 
 # Standalone PHP Bulk API Client
 
@@ -382,9 +352,7 @@ Once you have the Streaming API enabled, login to Workbench and go to Queries | 
 
 **What is SOQL Matrix view and how do I use it?**
 
-[![MatrixSoql.png](https://s3.amazonaws.com/dfc-wiki/en/images/a/ab/MatrixSoql.png)](/page/File:MatrixSoql.png)
-
-[![](//d2hwpln2xvs3s.cloudfront.net/skins/common/images/magnify-clip.png)](/page/File:MatrixSoql.png "Enlarge")
+![MatrixSoql.png](https://s3.amazonaws.com/dfc-wiki/en/images/a/ab/MatrixSoql.png)
 
 SOQL Matrix view is a powerful way to group query results into rows and columns, similar to a matrix report in Salesforce, but with the power of SOQL.
 
@@ -554,7 +522,7 @@ To get started, first follow the [Heroku Quickstart](http://devcenter.heroku.com
 
 2. Go into the directory: cd forceworkbench
 
-3. Create a new app on Heroku with the Phing buildpack: heroku create --buildpack [https://github.com/ryanbrainard/heroku-buildpack-phing.git](https://github.com/ryanbrainard/heroku-buildpack-phing.git)
+3. Create a new app on Heroku: heroku create --buildpack
 
 4. Push to Heroku: git push heroku master
 
