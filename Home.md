@@ -52,34 +52,34 @@ Workbench is a powerful, web-based suite of tools designed for administrators an
 
 Advanced Login
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/1/15/Wb2_describe.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Wb2_describe.png)
 
 Describing an Object
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/d/d4/Wb2_query_to_CSV.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Wb2_query_to_CSV.png)
 
 Exporting to a File
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/c/c7/Wb2_sso.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Wb2_sso.png)
 Single Sign-On Integration with Salesforce
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/4/41/Wb2_insert_smart_lookup.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Wb2_insert_smart_lookup.png)
 
 Inserting Records with Smart Lookup
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/1/1f/Wb2_search.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Wb2_search.png)
 
 Searching for Records
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/b/b1/Wb2_query.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Wb2_query.png)
 
 Running a Query in the Browser
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/a/a2/Wb2_metdataStatus.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Wb2_metdataStatus.png)
 
 Metadata Retrieve
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/2/23/Wb2_settings.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Wb2_settings.png)
 
 Workbench and API Settings
 
@@ -93,22 +93,22 @@ Workbench 25.0.1 introduces background processing for long running operations, w
 
 # What's New in Workbench 22.0.1
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/a/a1/Workbench-single-row-insert-select.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Workbench-single-row-insert-select.png)
 Single Record Section
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/c/c8/Workbench-single-row-insert.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Workbench-single-row-insert.png)
 
 Single Record Insert Page
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/1/1b/Workbench-single-row-detail.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Workbench-single-row-detail.png)
 
 Record Detail Page
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/c/c2/Workbench-id-action-hover.png)
+![](hhttps://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Workbench-id-action-hover.png)
 
 Id Actions Hover Menu
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/b/b4/Workbench-oauth-login.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Workbench-oauth-login.png)
 
 OAuth 2.0 Login without Need to Provide Credential to Workbench
 
@@ -138,7 +138,7 @@ In addition to updates for Salesforce Summer '11 and API 22.0, the new Workbench
 
 **NOTE**: This article has been updated for the Winter '12 release (API version 23.0). The [Streaming API documentation contains a code sample](http://www.salesforce.com/us/developer/docs/api_streaming/index_Left.htm#StartTopic=Content/code_sample_java_add_source.htm) that can be configured to work with both API version 23.0 and the previous release, 22.0.
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/e/e7/Streaming-client-torn.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Streaming-client-torn.png)
 
 With this new utility, in one easy-to-use interface, you can:
 
@@ -157,7 +157,7 @@ To learn more about the Streaming API and about the developer preview, [see the 
 
 ## User Info Hover
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/4/45/Screenshot-secondary-user-info.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Screenshot-secondary-user-info.png)
 
 This is a such simple feature that has already received plenty of praise during the beta for its helpfulness. Instead of having to go to the Session Info page to find additional information about your user, now you can just hover over the user info on the top-right of every page to see:
 
@@ -170,7 +170,7 @@ This is very helpful for users who commonly log into multiple orgs or jump betwe
 
 ## Enhanced Query Result Pagination
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/0/02/Incrementing_query_results.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/Incrementing_query_results.png)
 
 Another simple feature that goes a long way. Now, instead restarting on every page, the row numbers on SOQL query result continue from page to page.
 
@@ -186,9 +186,9 @@ The first time you use the extension, you will be prompted to provide your Workb
 
 **[Download for Google Chrome](http://forceworkbench.googlecode.com/files/workbenchtoolsforchrome-1.0.0.crx)**
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/d/de/WorkbenchToolsForFirefoxScreenshot.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/WorkbenchToolsForFirefoxScreenshot.png)
 
-![](https://s3.amazonaws.com/dfc-wiki/en/images/8/8e/WorkbenchToolsForGoogleChromeScreenshot.png)
+![](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/WorkbenchToolsForGoogleChromeScreenshot.png)
 
 # Standalone PHP Bulk API Client
 
@@ -352,7 +352,7 @@ Once you have the Streaming API enabled, login to Workbench and go to Queries | 
 
 **What is SOQL Matrix view and how do I use it?**
 
-![MatrixSoql.png](https://s3.amazonaws.com/dfc-wiki/en/images/a/ab/MatrixSoql.png)
+![MatrixSoql.png](https://github.com/forceworkbench/forceworkbench/blob/master/docs/images/MatrixSoql.png)
 
 SOQL Matrix view is a powerful way to group query results into rows and columns, similar to a matrix report in Salesforce, but with the power of SOQL.
 
@@ -460,14 +460,14 @@ Currently, Workbench only has one lonely keyboard shortcut, as a sort of experim
 
 ## Download
 
-Get the latest version of the Workbench from Google Code: [https://github.com/ryanbrainard/forceworkbench/tags](https://github.com/ryanbrainard/forceworkbench/tags)
+Get the latest version of the Workbench from Google Code: [https://github.com/forceworkbench/forceworkbench/tags](https://github.com/forceworkbench/forceworkbench/tags)
 
 ## Installation Instructions
 
 Workbench is built on PHP and is designed to be installed once on a central web server and shared by the users on your network; however, if you are the only user or just want to try it out, you can also just install a web server on your local computer (it's really not as scary as it sounds). To install and run Workbench, you must have a working web server, such as an Apache HTTP Server, with support for PHP and optionally HTTPS. Once it is installed on your web server, any of the users on your network will have on-demand access to the Workbench via their web browser. Alternatively, you can deploy Workbench to Heroku to create a publicly accessible instance of Workbench; see the section titled "Deploying Workbench to Heroku" below for details. For local installation, follow these instructions to install Apache HTTP Server, PHP, and Workbench:
 
 1. Install an xAMP (LAMP/WAMP/MAMP) package. An xAMP package is a pre-configured bundle of a Apache HTTP Server, MySQL, and PHP to make installation simple. To find an xAMP package, Windows users can see the [Comparison of WAMPs](http://en.wikipedia.org/wiki/Comparison_of_WAMPs) and Mac users can use [MAMP](http://www.mamp.info). Note, MySQL is not used by Workbench, so you can exclude installation of MySQL if the bundle you are installing allows it. Alternatively, you can also just install Apache and PHP separately instead of using a pre-configured xAMP package.
-2. [Download](https://github.com/ryanbrainard/forceworkbench/tags), unzip, drop the unzipped "workbench" folder into your server's web document root.
+2. [Download](https://github.com/forceworkbench/forceworkbench/tags), unzip, drop the unzipped "workbench" folder into your server's web document root.
 3. Try going to [http://localhost/workbench](http://localhost/workbench) (adjust for different base URLs and/or port numbers). If this does not work, go through the advanced instructions below to make sure you've got everything setup correctly. If you are still having problems, post a message on the [Workbench discussion group](http://groups.google.com/group/forceworkbench). Also, be sure to look at the [Security FAQs](http://wiki.developerforce.com/index.php/Workbench#Security) for information on securing your instance.
 
 Once you get Workbench all setup, make sure you [install one of the Workbench Tools browser extensions](http://wiki.developerforce.com/page/Workbench#Automatic_Login_with_Workbench_Tools_Browser_Extensions) to get one-click login from Salesforce to Workbench, and [join the Workbench Google Group](http://groups.google.com/group/forceworkbench/subscribe) for updates and discussion.
@@ -518,7 +518,7 @@ Another option for running Workbench is to deploy to the [Heroku](http://www.her
 
 To get started, first follow the [Heroku Quickstart](http://devcenter.heroku.com/articles/quickstart). For "Step 4: Deploy An Application," follow these steps:
 
-1. Clone the Workbench repo: git clone [https://github.com/ryanbrainard/forceworkbench.git](https://github.com/ryanbrainard/forceworkbench.git)
+1. Clone the Workbench repo: git clone [https://github.com/forceworkbench/forceworkbench.git](https://github.com/forceworkbench/forceworkbench.git)
 
 2. Go into the directory: cd forceworkbench
 
@@ -607,7 +607,7 @@ The instructions above work for most people, but in case you are having problems
 
 * Restart your web server and re-load your phpinfo.php file to ensure it is still working.
 
-* [Download](https://github.com/ryanbrainard/forceworkbench/tags) and unzip the Workbench zip file into your web server's document root.
+* [Download](https://github.com/forceworkbench/forceworkbench/tags) and unzip the Workbench zip file into your web server's document root.
 
 * Point your web browser to [https://localhost/workbench](https://localhost/workbench) and you should be redirected to the Workbench login page, where you can login using your salesforce.com username and password.
 
