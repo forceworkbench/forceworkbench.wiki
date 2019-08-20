@@ -9,3 +9,5 @@ In order to install Workbench in your organization complete the following steps.
 
 
 You may wish to manage the app’s policies to restrict who in your organization can use the app. After the application is installed, navigate to **Setup** > **Apps** > **Connected Apps OAuth Usage**. From there you can set IP or other restrictions.
+
+If you see the error `OAUTH_APP_BLOCKED: this app is blocked by admin` you must contact your org's administrator for them to follow the above instructions.
