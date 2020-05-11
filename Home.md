@@ -210,7 +210,7 @@ It is also designed to provide just enough support to achieve these goals withou
 
 **What login methods does Workbench support?**
 
-Workbench supports standard username/password login, login with a session id, and OAuth 2.0 remote access login. In addition, Workbench Tools for Firefox is a browser extension that transfers your session from the Salesforce user interface to Workbench with the click of a button. See below for details of these login methods.
+Workbench supports login with a session id and OAuth 2.0 remote access login. In addition, Workbench Tools for Firefox is a browser extension that transfers your session from the Salesforce user interface to Workbench with the click of a button. See below for details of these login methods.
 
 **What is does OAuth login and how is it configured?**
 
@@ -262,21 +262,13 @@ Workbench has exposed an API to allow users to automatically log in to Workbench
    * Encoding: Unicode UTF-8
 6. Save
 
-**Can I just pass in my username and password directly into the URL for an auto-login bookmark?**
-
-Yes, but this option is NOT recommended for production environments or any environment that needs to be secure. This should only be used for a test environment where you do not care if anyone sees your password in plain text, as it will be visible directly in the URL and not secured in any way. If you understand the security risk, this is the URL format of the link to auto-login:
-
-`https://<your_server>/workbench/login.php?un=<your_username>&pw<your_password>`
-
 **Can I auto-login with advanced settings or other programmatic alternatives?**
 
 Yes, you can login using query parameters that support everything that could be configured through the user interface. Below is the complete list of query parameters for login.php, with syntax similar to the FAQs above:
 
 | Parameter | Description | Restrictions |
 |--------|--------|--------|
-| un| Username| Must be used with pw and without sid|
-| pw| Password| Must be used with un and without sid. Understand the security risks associated with this parameter -- your password will be visible in plain text in the URL. Strongly NOT recommended for production organizations.|
-| sid| User's authenticated Session Id| Must be used without un or pw|
+| sid| User's authenticated Session Id|
 | serverUrl| Full API Server URL| Must be used without inst or api. Can be used with un/pw OR sid.|
 | inst| Organization's API instance (i.e. na1-api, eu0-api, cs0-api). This parameter overrides the Default Instance specified in Settings.| Used to dynamically build the Server URL. Can be used optionally with api; otherwise default API version is used. Must not be used with serverUrl.|
 | api| API Version. This parameter overrides the Default API Version specified in Settings.| Used to dynamically build the Server URL. Can be used optionally with inst; otherwise default instance is used. Must not be used with serverUrl.|
