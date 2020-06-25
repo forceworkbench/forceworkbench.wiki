@@ -124,7 +124,7 @@ Workbench also introduces a new detail page to see all the fields of any record.
 
 ## Security: OAuth Login, CSRF, Org Id Restrictions & More
 
-On the security front, Workbench 22.0.1 is the most secure release ever. To start, Workbench now supports OAuth 2.0 login in addition to the existing Standard and Advanced login options. In addition, an option has been added that requires end-to-end SSL is being used from the end user to Workbench and from Workbench to Salesforce. On the backend, there is now CSFRF protection, enhanced XSS protection, and optional org id whitelisting and blacklisting, which is great for administrators who want to limit to which orgs user can login from their Workbench instance.
+On the security front, Workbench 22.0.1 is the most secure release ever. To start, Workbench now supports OAuth 2.0 login in addition to the existing Standard and Advanced login options. In addition, an option has been added that requires end-to-end SSL is being used from the end user to Workbench and from Workbench to Salesforce. On the backend, there is now CSFRF protection, enhanced XSS protection, and optional org id allowlisting and blocklisting, which is great for administrators who want to limit to which orgs user can login from their Workbench instance.
 
 ## ...and a lot more
 
@@ -438,7 +438,7 @@ In addition to the standard CSRF protection in Workbench, you can also enable Lo
 
 **How do I block or only allow certain orgs to use my Workbench instance?**
 
-Workbench 22.0.1 introduced a blacklist/whitelist feature admins can configure to do just this. In your config/overrides.php file, find the "ORG ID WHITELIST / BLACKLIST" section and follow the instructions to add or remove organizations.
+Workbench 22.0.1 introduced a allowlist/blocklist feature admins can configure to do just this. In your config/overrides.php file, find the "ORG ID ALLOWLIST / BLOCKLIST" section and follow the instructions to add or remove organizations.
 
 ## Keyboard Shortcuts
 
